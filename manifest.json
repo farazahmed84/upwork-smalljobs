@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Upwork Job Filter",
+  "version": "1.1",
+  "description": "Filter jobs based on description length by Faraz Ahmed",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.upwork.com/nx/search/jobs*",
+        "https://upwork.com/nx/search/jobs*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}
